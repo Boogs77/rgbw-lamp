@@ -15,15 +15,14 @@ rev. 1.1, 2 January 2021, drawn in EasyEDA.
 
 | Folder | Content |
 |---|---|
-| [`2021/`](2021/README.md) | original material: photos of the board and of the lamp assembly |
+| [`2021/`](2021/README.md) | original material: schematic, photos of the board and of the lamp assembly |
 
-Rev. 02 will go in `v2/`, with the same layout as [gate-wifi](https://github.com/Boogs77/gate-wifi).
+## Rev. 02 (December 2026)
 
-## Plan (rev. 02)
+[`v2/`](v2/README.md): a [perfboard version](v2/perfboard/README.md) with wiring drawings and a PCB
+version with Gerber files, BOM and 3D model, same layout as [gate-wifi](https://github.com/Boogs77/gate-wifi).
 
-1. Recover the 2021 schematic, EasyEDA project and firmware.
-2. Redraw the same circuit with through-hole parts, checking it for errors.
-3. Board, Gerber files, BOM, 3D model and views from Fusion 360.
-4. Firmware (ESPHome) without secrets.
+![3D view](v2/images/3d_front.png)
 
-Status (12 December 2026): photos collected; schematic and project files still to be recovered.
+To do: firmware (ESPHome, without secrets), measure the strip current, check the supply wiring against
+the original board. Nothing of rev. 02 has been built or tested.
