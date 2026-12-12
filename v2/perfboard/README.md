@@ -8,6 +8,13 @@ from the top. The Q1-Q4 transistors and the heat sink stick out of the board, as
 
 ![Solder side](wiring_bottom.png)
 
+## 3D model
+
+![3D view](3d_components.png)
+![3D solder side](3d_solder_side.png)
+
+`rgbw_lamp_perfboard.step`, nominal component sizes.
+
 ## Before fitting the ESP-12F
 
 Power the board with 24 V **without the module** and turn RV1 until J3 `3V3` reads 3.3 V.

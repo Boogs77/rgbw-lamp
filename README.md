@@ -24,5 +24,11 @@ version with Gerber files, BOM and 3D model, same layout as [gate-wifi](https://
 
 ![3D view](v2/images/3d_front.png)
 
-To do: firmware (ESPHome, without secrets), measure the strip current, check the supply wiring against
+The firmware running on the lamps is in [`v2/esphome/`](v2/esphome/README.md).
+
+To do: measure the strip current, check the supply wiring against
 the original board. Nothing of rev. 02 has been built or tested.
+
+## License
+
+Hardware: [CERN-OHL-P-2.0](LICENSE). Firmware: [MIT](v2/esphome/LICENSE).

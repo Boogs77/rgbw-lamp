@@ -15,6 +15,7 @@ Two builds of the same controller:
 | `gerber/` | Gerber and drill files, `rgbw_lamp_v2_gerber.zip` for the PCB maker |
 | `docs/BOM.csv` | bill of materials |
 | `rgbw_lamp_v2.step` | 3D model (nominal component sizes) |
+| `esphome/` | firmware, without secrets |
 | `images/` | schematic, copper and 3D views exported from Fusion 360 |
 
 ![Schematic](images/schematic.png)
