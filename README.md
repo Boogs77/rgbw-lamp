@@ -103,6 +103,10 @@ without passwords. It works with the 2021 board and with rev. 02 (same pins).
 The 2021 lamps are in use. **Rev. 02 has not been built or tested.** Still to do: measure the strip
 current, and check the supply wiring against the original board.
 
+## Related
+
+More devices of the same kind: [esphome-projects](https://github.com/Boogs77/esphome-projects).
+
 ## License
 
 Hardware: [CERN-OHL-P-2.0](LICENSE). Firmware: [MIT](v2/esphome/LICENSE).
