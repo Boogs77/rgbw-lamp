@@ -12,6 +12,9 @@ perfboard version and the rev. 02 PCB. This copy has not been compiled separatel
 1. Copy `secrets.example.yaml` to `secrets.yaml` and fill it in (never commit it).
 2. First flash over serial on the bare module: `esphome run rgbw_lamp.yaml`. Later updates go over WiFi.
 
+The native API is encrypted, OTA updates ask for a password and the web page asks for a login,
+with firmware upload from the page disabled.
+
 `dark.js` forces the dark theme of the ESPHome web page.
 
 Licensed under the [MIT license](LICENSE).
